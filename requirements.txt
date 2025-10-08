@@ -1,0 +1,8 @@
+streamlit
+pandas
+matplotlib
+langchain
+langchain-google-genai
+langchain-experimental
+google-generativeai
+tabulate
